@@ -8,6 +8,6 @@
   },
   "dependencies": {
     "chalk": "^4.1.0",
-    "pre-commit": "^1.2.2"
+    "pre-commit": "^2.0.0"
   }
 }
